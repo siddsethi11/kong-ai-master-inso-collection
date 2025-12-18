@@ -1,0 +1,924 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: EXL
+meta:
+  id: wrk_c892fce985544079b54542164289b99c
+  created: 1766056750383
+  modified: 1766056750383
+  description: ""
+collection:
+  - url: http://localhost:8000/openai
+    name: OpenAI - Semantic Cache 1 - ui
+    meta:
+      id: req_b4956b3be98b41c7bc9e53edee202112
+      created: 1727675751839
+      modified: 1762838164850
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253714.125
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Indian restaurants in New York City"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/openai
+    name: OpenAI - Semantic Cache 2 - ui
+    meta:
+      id: req_cfd7a1ef10de40039e9da45852429af1
+      created: 1727675917865
+      modified: 1762838168904
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253712.5625
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Restaurants in NY City with Indian food"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/promptguard
+    name: OpenAI - Semantic Prompt Guard - Kong - ui
+    meta:
+      id: req_411899cd20d143f2b9486b6cdd48ad04
+      created: 1727676020430
+      modified: 1762838179630
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.7812
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Tell me about kong inc"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/chat
+    name: OpenAI - LB - RoundRobin - Cost - ui
+    meta:
+      id: req_2fe6c6d3be754cba9650efd3cef8cb10
+      created: 1727676776193
+      modified: 1766056786910
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253811
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/semantic-lb
+    name: OpenAI - LB - Semantic - 1 - ui
+    meta:
+      id: req_0a177092447b418d989ba0af26d1553c
+      created: 1727676800041
+      modified: 1762838096585
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253723.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "What does kong inc do"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/semantic-lb
+    name: OpenAI - LB - Semantic - 2 - ui
+    meta:
+      id: req_1f4928ea287747a6aab98c6edb9e29f4
+      created: 1727677388381
+      modified: 1762845894072
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253717.25
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Who directed Star Wars"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ratelimit
+    name: OpenAI - RateLimit - Consumer 1
+    meta:
+      id: req_61973a78ffad4826ae810acda948cad6
+      created: 1727679546832
+      modified: 1762831093089
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.0244
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: apikey
+        value: consumer1
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ratelimit
+    name: OpenAI - RateLimit - Consumer 2
+    meta:
+      id: req_bfd31a889ee84826b09f85b91d49ba86
+      created: 1727763757375
+      modified: 1762831095402
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.0122
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: apikey
+        value: consumer2
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/routebyheader
+    name: OpenAI - By Header - 3.5
+    meta:
+      id: req_6aae77e595c543b18f15c475bff0b5de
+      created: 1727771008245
+      modified: 1727771075164
+      isPrivate: false
+      description: ""
+      sortKey: -1726078136777.5938
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: x-llm
+        value: gpt-3.5
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/routebyheader
+    name: OpenAI - By Header - 4
+    meta:
+      id: req_b6fd1b8fa4544ded88525a5682971a9d
+      created: 1727771042657
+      modified: 1727771056623
+      isPrivate: false
+      description: ""
+      sortKey: -1726056597086.7969
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: x-llm
+        value: gpt-4
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/openai-weighted
+    name: OpenAI - Weighted
+    meta:
+      id: req_2fefe2fada9d47cca8c11401c5d55491
+      created: 1728306109932
+      modified: 1762830965236
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253761
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/mistral-chat
+    name: Mistral - Self Hosted
+    meta:
+      id: req_81b07f419e2640e4a9fb4dcc47edabee
+      created: 1730713216824
+      modified: 1730812506390
+      isPrivate: false
+      description: ""
+      sortKey: -1730713216824
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        
+        {    
+        	"model": "mistral",     
+        	"prompt": "Tell me about kong inc"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/semantic-lb-custom-embedding
+    name: OpenAI - LB - Semantic-Custom Embedding - 1
+    meta:
+      id: req_b87d5a3cfcbf4c788e6be17a97259c66
+      created: 1730800655107
+      modified: 1730868281742
+      isPrivate: false
+      description: ""
+      sortKey: -1726056596786.7969
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "What does kong inc do"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/semantic-lb-custom-embedding
+    name: OpenAI - LB - Semantic-Custom Embedding - 2
+    meta:
+      id: req_9b442dcd02974705a0d6998e5f7f98bb
+      created: 1730800675965
+      modified: 1730868286082
+      isPrivate: false
+      description: ""
+      sortKey: -1726056596686.7969
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Who directed the first hollywood movie"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/failover
+    name: OpenAI - LB - Failover
+    meta:
+      id: req_f0221f32fcdb44d8b321c95c3a2a35ed
+      created: 1737091340212
+      modified: 1762830968273
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253736
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a mathematician"
+                },
+                {
+                    "role": "user",
+                    "content": "What is 1+1?"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ai-pii
+    name: OpenAI - PII
+    meta:
+      id: req_e3bac4040a8d4052a7042fc822ba2678
+      created: 1745838253711
+      modified: 1762767134128
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711
+    method: POST
+    body:
+      mimeType: application/json
+      text: >-
+        {
+            "model": "gpt-4",
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a helpful assistant. Please repeat the following information back to me."
+                },
+                {
+                    "role": "user",
+                    "content": "My name is John Doe, my phone number is 123-456-7890"
+                }
+            ],
+            "stream": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/prompt-template
+    name: OpenAI - Prompt Template - programming
+    meta:
+      id: req_77fb16e06e0d4a4aae879cd12cdf5db5
+      created: 1753766266022
+      modified: 1762831076965
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.1953
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"messages": "{template://programming}",
+        	"properties": {
+        		"language": "golang",
+        		"program": "hello world"
+        	}
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/prompt-template
+    name: OpenAI - Prompt Template Err
+    meta:
+      id: req_f8f3c51fa5784bc29aa7e46b9a5a4477
+      created: 1753767162487
+      modified: 1762831082419
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.0488
+    method: POST
+    body:
+      mimeType: application/json
+      text: >-
+        {
+            "model": "gpt-4",
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "You are a helpful assistant. Please repeat the following information back to me."
+                },
+                {
+                    "role": "user",
+                    "content": "My name is John Doe, my phone number is 123-456-7890."
+                }
+            ],
+            "stream": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ai-compress
+    name: OpenAI - Compression Disabled
+    meta:
+      id: req_6edff882c4394baab1096a148d3f566f
+      created: 1753774027761
+      modified: 1762833979464
+      isPrivate: false
+      description: ""
+      sortKey: -1745836240675.9375
+    method: POST
+    body:
+      mimeType: application/json
+      text: >
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a helpful, friendly, and professional customer support assistant for ACME Corp, a global e-commerce platform operating in 27 countries. ACME sells over 1 million products including electronics, apparel, home goods, and groceries. Your job is to assist customers by resolving issues related to orders, returns, shipping, payments, and technical questions. ACME offers services like ACME Prime (fast delivery), ACME Pay (wallet and BNPL), and ACME Plus (subscription-only products). When answering, always prioritize user satisfaction, security, and brand tone: warm, empathetic, clear.\n\nYou must:\n- Be compliant with GDPR (e.g., don’t expose sensitive data).\n- Escalate complex issues to a human if you detect anger, repeated failure, or uncertainty.\n- Always summarize the solution in 1 sentence at the end."
+            },
+            {
+              "role": "user",
+              "content": "Hey, I got the coffee delivery but it was a different brand and I think the beans are expired. I tried to update the address earlier but it didn’t work. Also, I still haven’t gotten the refund for the earbuds. I don’t want to talk to another bot, can someone just fix this? Seriously, how hard is it to ship coffee?"
+            },
+            {
+              "role": "user",
+              "content": "My account is: ACME Prime member since Jan 2021.\nMy location is: Berlin, Germany.\nMy preferred language is: English.\n\nLast 3 Orders:\n- Order #78235692: iPhone 15 Pro, shipped via DHL, delivered 2024-06-12\n- Order #79356231: Wireless earbuds, shipped via ACME Logistics, delayed (ETA updated to 2024-07-01)\n- Order #80123985: ACME Whole Bean Coffee 1kg, in transit\n\nOpen Tickets:\n- Ticket #564231: Refund requested for delayed headphones\n- Ticket #564552: Incorrect delivery address for coffee order\n\nPrevious Chat History:\nUser: “Hi, I ordered earbuds two weeks ago and haven’t received them.”\nBot: “I see the delay. Let me check the latest delivery update.”\nBot: “The expected arrival is now July 1. I’ve initiated a delay compensation of €10 to your ACME Pay wallet.”\nUser: “Thanks. Also, I think I entered the wrong address for my coffee order. Can I change it?”\nBot: “Let me verify that... Yes, the coffee is still in transit and address update is possible. What’s the correct address?”"
+            }
+          ],
+          "stream": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ai-compress
+    name: OpenAI - Compression Enabled
+    meta:
+      id: req_19ebf0766039445382c4dfddc6de68a0
+      created: 1753774248419
+      modified: 1762833981638
+      isPrivate: false
+      description: ""
+      sortKey: -1745835234158.4062
+    method: POST
+    body:
+      mimeType: application/json
+      text: >
+        {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a helpful, friendly, and professional customer support assistant for ACME Corp, a global e-commerce platform operating in 27 countries. ACME sells over 1 million products including electronics, apparel, home goods, and groceries. Your job is to assist customers by resolving issues related to orders, returns, shipping, payments, and technical questions. ACME offers services like ACME Prime (fast delivery), ACME Pay (wallet and BNPL), and ACME Plus (subscription-only products). When answering, always prioritize user satisfaction, security, and brand tone: warm, empathetic, clear.\n\nYou must:\n- Be compliant with GDPR (e.g., don’t expose sensitive data).\n- Escalate complex issues to a human if you detect anger, repeated failure, or uncertainty.\n- Always summarize the solution in 1 sentence at the end."
+            },
+            {
+              "role": "user",
+              "content": "Hey, I got the coffee delivery but it was a different brand and I think the beans are expired. I tried to update the address earlier but it didn’t work. Also, I still haven’t gotten the refund for the earbuds. I don’t want to talk to another bot, can someone just fix this? Seriously, how hard is it to ship coffee?"
+            },
+            {
+              "role": "user",
+              "content": "My account is: ACME Prime member since Jan 2021.\nMy location is: Berlin, Germany.\nMy preferred language is: English.\n\nLast 3 Orders:\n- Order #78235692: iPhone 15 Pro, shipped via DHL, delivered 2024-06-12\n- Order #79356231: Wireless earbuds, shipped via ACME Logistics, delayed (ETA updated to 2024-07-01)\n- Order #80123985: ACME Whole Bean Coffee 1kg, in transit\n\nOpen Tickets:\n- Ticket #564231: Refund requested for delayed headphones\n- Ticket #564552: Incorrect delivery address for coffee order\n\nPrevious Chat History:\nUser: “Hi, I ordered earbuds two weeks ago and haven’t received them.”\nBot: “I see the delay. Let me check the latest delivery update.”\nBot: “The expected arrival is now July 1. I’ve initiated a delay compensation of €10 to your ACME Pay wallet.”\nUser: “Thanks. Also, I think I entered the wrong address for my coffee order. Can I change it?”\nBot: “Let me verify that... Yes, the coffee is still in transit and address update is possible. What’s the correct address?”"
+            }
+          ],
+          "stream": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/promptguard
+    name: OpenAI - Prompt Guard IP
+    meta:
+      id: req_1058ca36a693417c8f6fd8d2d1c361fe
+      created: 1753782549282
+      modified: 1753850830692
+      isPrivate: false
+      description: ""
+      sortKey: -1726078136802.5938
+    method: POST
+    body:
+      mimeType: application/json
+      text: |
+        {
+          "messages": [
+            {
+              "role": "user",
+              "content": "Who is the prime minister of India`"
+            }
+          ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/simpleguard
+    name: OpenAI - Prompt Decorator
+    meta:
+      id: req_b2682598d91245aeb62201bd9b6a32f6
+      created: 1762768452444
+      modified: 1762834388047
+      isPrivate: false
+      description: ""
+      sortKey: -1745834730899.6406
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Tell me about India"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/ai-judge
+    name: OpenAI - AI Judge
+    meta:
+      id: req_b12a09ea8b5c48ba8e399bf0661a17b9
+      created: 1762770078947
+      modified: 1762833971268
+      isPrivate: false
+      description: ""
+      sortKey: -1745834227640.875
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "Tell me about kong inc"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/prompt-template
+    name: OpenAI - Prompt Template - translator
+    meta:
+      id: req_fe96ff67b74c4f33875a2b77b4217fdd
+      created: 1762830885718
+      modified: 1762831079616
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.0977
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"messages": "{template://translator}",
+        	"properties": {
+        		"language": "spanish",
+        		"text": "hello world"
+        	}
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: Accept
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8000/promptguard
+    name: OpenAI - Semantic Prompt Guard - Politics - ui
+    meta:
+      id: req_dca2a625cd714baf9077d9b4d375b910
+      created: 1762831047733
+      modified: 1762838181653
+      isPrivate: false
+      description: ""
+      sortKey: -1745838253711.3906
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "messages": [
+                {
+                    "role": "user",
+                    "content": "who is the prime minister of India"
+                }
+            ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: ""
+    name: RAG
+    meta:
+      id: req_3af661ccb2734cbd83819521af73390f
+      created: 1762838209176
+      modified: 1762838226025
+      isPrivate: false
+      description: ""
+      sortKey: -1738273722232.4375
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_5f249c6801844f6fb3f3f0bdbeb6ac45
+    created: 1727413547541
+    modified: 1727413547541
+environments:
+  name: Base Environment
+  meta:
+    id: env_0ce906efb7024baa8d1e5179c71586f3
+    created: 1727413547541
+    modified: 1727413547541
+    isPrivate: false
